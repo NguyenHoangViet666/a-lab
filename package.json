@@ -1,0 +1,25 @@
+{
+  "name": "a-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "do-luat": "esbuild tools/do-luat.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/do-luat.mjs --log-level=error && node node_modules/.cache/do-luat.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/literata": "^5.3.1",
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "fflate": "^0.8.4"
+  }
+}
