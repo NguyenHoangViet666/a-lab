@@ -11,6 +11,8 @@ npm run build    # ra một file duy nhất: dist/index.html
 
 `dist/index.html` mở thẳng từ ổ đĩa được, hoặc đặt lên máy chủ tĩnh nào cũng chạy. Thẻ Content-Security-Policy trong trang chặn mọi kết nối ra ngoài, kể cả khi sau này có mã lỡ gọi mạng.
 
+Mỗi lần `main` thay đổi, GitHub Actions chạy test, build rồi đăng lên https://nguyenhoangviet666.github.io/a-lab/. Test hỏng thì không đăng. Repo cần bật Pages một lần ở Settings, Pages, Source chọn GitHub Actions.
+
 ## Cấu trúc
 
 | Chỗ | Việc |
